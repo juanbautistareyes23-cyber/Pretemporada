@@ -1,0 +1,17 @@
+{
+  "name": "Pretemporada de rugby",
+  "short_name": "Pretemporada",
+  "description": "Plan de 9 semanas, registro de cargas, tests físicos y checklist diario.",
+  "lang": "es-AR",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#0e2c5a",
+  "theme_color": "#0e2c5a",
+  "icons": [
+    { "src": "icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any" },
+    { "src": "icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any" },
+    { "src": "icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+  ]
+}
